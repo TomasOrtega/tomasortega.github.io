@@ -176,6 +176,8 @@ module CvBibliography
     end
 
     def pages
+      return "Art. #{Text.plain(@fields['eid'])}" if present?(@fields["eid"])
+
       present?(@fields["pages"]) ? "pp. #{Text.plain(@fields['pages'])}" : ""
     end
 
