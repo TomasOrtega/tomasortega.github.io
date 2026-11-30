@@ -1,0 +1,25 @@
+---
+permalink: /blog/feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }} · Blog</title>
+    <link>{{ '/blog/' | absolute_url | xml_escape }}</link>
+    <description>Research notes and software projects by {{ site.author | xml_escape }}.</description>
+    <language>{{ site.lang | xml_escape }}</language>
+    <atom:link href="{{ '/blog/feed.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml" />
+    {% assign posts = site.stories | sort: "date" | reverse %}
+    {% for post in posts %}
+      {% assign url = '/blog/#' | append: post.slug | absolute_url %}
+      {% assign excerpt = post.description | default: post.excerpt %}
+      <item>
+        <title>{{ post.title | xml_escape }}</title>
+        <link>{{ url | xml_escape }}</link>
+        <guid isPermaLink="true">{{ url | xml_escape }}</guid>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <description>{{ excerpt | strip_html | normalize_whitespace | xml_escape }}</description>
+      </item>
+    {% endfor %}
+  </channel>
+</rss>

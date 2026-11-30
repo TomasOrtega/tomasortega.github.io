@@ -28,6 +28,12 @@ permalink: /
 I'm originally from Sant Cugat, near Barcelona, and have lived in Madison, Pasadena, Irvine, and now Philadelphia.
 I'm a Research Software Engineer with the [Princeton Language and Intelligence](https://pli.princeton.edu/) group at Princeton University.
 
+I'm broadly interested in **optimization**, **information theory**, and **AI**.
+My dissertation focused on distributed algorithms and privacy-preserving machine learning, particularly over real-world communication networks.
+More recently, I have been working on **AI for theorem proving** and **formalized mathematics**.
+
+I write about my research and software projects [on my blog]({{ "/blog/" | relative_url }}).
+
 I completed my PhD in Electrical Engineering and Computer Science at UC Irvine, advised by
 [Hamid Jafarkhani](https://www.ece.uci.edu/~hamidj/).
 My thesis was on
@@ -37,11 +43,3 @@ Previously, I worked at NASA's JPL with [Marc Sanchez-Net](https://scholar.googl
 Before UCI, I completed a double degree in Mathematics and Electrical Engineering at Universitat Politècnica de Catalunya through the [CFIS program](https://cfis.upc.edu/en), followed by an MS in [Advanced Mathematics and Mathematical Engineering](https://mamme.masters.upc.edu/en) focused on discrete mathematics and information theory.
 
 For my undergraduate thesis, I worked with the Communications Architectures and Research Section at [NASA's Jet Propulsion Laboratory](https://www.jpl.nasa.gov/), helping build the next generation of space radios.
-
-## Research interests
-
-I'm broadly interested in **optimization**, **information theory**, and **AI**.
-My dissertation focused on distributed algorithms and privacy-preserving machine learning, particularly over real-world communication networks.
-More recently, I have been working on **AI for theorem proving** and **formalized mathematics**.
-
-Explore a selection of my work on the [highlighted projects page]({{ "/projects/" | relative_url }}).

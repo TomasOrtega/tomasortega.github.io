@@ -1,6 +1,9 @@
 # Development
 
-Edit `index.md`, `projects.md`, and `cv.md` for page content.
+Edit `index.md` and `cv.md` for page content.
+Add blog posts as `_stories/YYYY-MM-DD-slug.md` with a `title` in the front matter.
+Use the paper's publication date or the repository's public date in the filename.
+For a featured post, add `description`, `image`, and `image_alt` to its front matter and list its slug in `blog.html`.
 Edit `_bibliography/publications.bib` for publications.
 
 ## Setup

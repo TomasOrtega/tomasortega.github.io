@@ -1,6 +1,6 @@
 <figure class="project-figure">
   <a href="{{ include.href | escape }}">
-    <img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}"{% if include.width %} width="{{ include.width }}"{% endif %}{% if include.title %} title="{{ include.title | escape }}"{% endif %}>
+    <img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy"{% if include.width %} width="{{ include.width }}"{% endif %}{% if include.title %} title="{{ include.title | escape }}"{% endif %}>
   </a>
   {% if include.caption or include.credit %}
   <figcaption>

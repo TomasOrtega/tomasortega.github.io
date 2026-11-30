@@ -6,6 +6,10 @@ url: "https://tomasortega.net"
 strict_front_matter: true
 cv_bibliography: "_bibliography/publications.bib"
 
+collections:
+  stories:
+    output: false
+
 markdown: kramdown
 kramdown:
   input: GFM

@@ -1,0 +1,31 @@
+---
+permalink: /projects/
+---
+
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects · {{ site.title }}</title>
+    <link rel="canonical" href="{{ '/blog/' | absolute_url }}">
+    <script>
+      const projectAnchors = {
+        "#things-i-built-for-fun": "all-posts",
+        {% for post in site.stories %}
+          {% if post.project_anchor %}
+            "#{{ post.project_anchor }}": {{ post.slug | jsonify }},
+          {% endif %}
+        {% endfor %}
+      };
+      const blogUrl = {{ '/blog/' | relative_url | jsonify }};
+      window.location.replace(blogUrl + "#" + (projectAnchors[window.location.hash] || "featured"));
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url={{ '/blog/#featured' | relative_url }}">
+    </noscript>
+  </head>
+  <body>
+    <p>Find my projects <a href="{{ '/blog/#featured' | relative_url }}">on the blog</a>.</p>
+  </body>
+</html>
