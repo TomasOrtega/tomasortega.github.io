@@ -14,5 +14,5 @@ gem "bigdecimal", "4.1.3"
 gem "webrick", "1.9.2"
 
 group :development do
-  gem "rubocop", "~> 1.92.3", require: false
+  gem "rubocop", "~> 1.93.0", require: false
 end
