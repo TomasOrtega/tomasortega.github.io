@@ -10,7 +10,7 @@ gem "kramdown-parser-gfm", "1.1.0"
 
 # Ruby 4 no longer bundles these Jekyll runtime dependencies.
 gem "base64", "0.3.0"
-gem "bigdecimal", "4.1.3"
+gem "bigdecimal", "4.1.4"
 gem "webrick", "1.9.2"
 
 group :development do
